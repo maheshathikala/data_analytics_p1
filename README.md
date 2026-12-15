@@ -1,10 +1,16 @@
-# Data Analytics Project 1 
 # Olist E-commerce Sales Analytics
 
 End-to-end analysis of the Olist Brazilian e-commerce dataset (about 100K orders, 9 related tables): load into MySQL, answer business questions with SQL, explore in Python, and present in dashboards.
 
 ## Dataset
+
 Olist Brazilian E-commerce Public Dataset (Kaggle). The CSV files are not stored in this repo. Download them from Kaggle and place them in the `data/` folder.
+
+## Database design
+
+![ER diagram](docs/olist_er_diagram.png)
+
+Table keys and relationships: [docs/tables.md](docs/tables.md)
 
 ## Business questions
 
@@ -27,9 +33,11 @@ Olist Brazilian E-commerce Public Dataset (Kaggle). The CSV files are not stored
 10. Do orders paid in installments have a higher order value?
 
 ## Tools
+
 MySQL, Python, Jupyter, Power BI, Git/GitHub
 
 ## Project structure
+
 - `data/` source data (not committed)
 - `sql/` schema and analysis queries
 - `notebooks/` Python analysis
